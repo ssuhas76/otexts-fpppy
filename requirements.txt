@@ -1,0 +1,10 @@
+pandas
+numpy
+utilsforecast
+fpppy
+seaborn
+matplotlib
+cycler
+statsforecast
+ipykernel
+statsmodels
